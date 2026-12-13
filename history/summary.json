@@ -76,12 +76,12 @@
     "url": "https://help.comn.click/",
     "icon": "https://icons.duckduckgo.com/ip3/help.comn.click.ico",
     "slug": "help-site",
-    "status": "up",
-    "uptime": "96.67%",
-    "uptimeDay": "32.04%",
-    "uptimeWeek": "90.29%",
-    "uptimeMonth": "96.58%",
-    "uptimeYear": "96.67%",
+    "status": "down",
+    "uptime": "96.70%",
+    "uptimeDay": "58.26%",
+    "uptimeWeek": "90.24%",
+    "uptimeMonth": "96.57%",
+    "uptimeYear": "96.70%",
     "time": 899,
     "timeDay": 990,
     "timeWeek": 953,
@@ -94,7 +94,8 @@
       "2026-10-29": 356,
       "2026-11-26": 520,
       "2026-12-12": 735,
-      "2026-12-11": 244
+      "2026-12-11": 244,
+      "2026-12-13": 5
     }
   },
   {
@@ -120,12 +121,12 @@
     "url": "https://bot.comn.click/health",
     "icon": "https://icons.duckduckgo.com/ip3/bot.comn.click.ico",
     "slug": "telegram-bot",
-    "status": "up",
-    "uptime": "94.62%",
-    "uptimeDay": "32.37%",
+    "status": "down",
+    "uptime": "94.67%",
+    "uptimeDay": "58.59%",
     "uptimeWeek": "90.34%",
     "uptimeMonth": "96.60%",
-    "uptimeYear": "94.62%",
+    "uptimeYear": "94.67%",
     "time": 687,
     "timeDay": 747,
     "timeWeek": 715,
@@ -138,7 +139,8 @@
       "2026-10-29": 351,
       "2026-11-26": 515,
       "2026-12-12": 735,
-      "2026-12-11": 239
+      "2026-12-11": 239,
+      "2026-12-13": 0
     }
   }
 ]
