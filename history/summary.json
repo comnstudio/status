@@ -13,7 +13,7 @@
     "time": 1173,
     "timeDay": 981,
     "timeWeek": 1168,
-    "timeMonth": 1149,
+    "timeMonth": 1144,
     "timeYear": 1173,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 888,
     "timeDay": 984,
     "timeWeek": 598,
-    "timeMonth": 849,
+    "timeMonth": 837,
     "timeYear": 888,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 1206,
     "timeDay": 1277,
     "timeWeek": 1473,
-    "timeMonth": 1233,
+    "timeMonth": 1225,
     "timeYear": 1206,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 968,
     "timeDay": 1001,
     "timeWeek": 975,
-    "timeMonth": 925,
+    "timeMonth": 914,
     "timeYear": 968,
     "dailyMinutesDown": {}
   },
@@ -76,16 +76,16 @@
     "url": "https://help.comn.click/",
     "icon": "https://icons.duckduckgo.com/ip3/help.comn.click.ico",
     "slug": "help-site",
-    "status": "up",
+    "status": "down",
     "uptime": "96.18%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.45%",
-    "uptimeMonth": "94.92%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "89.73%",
+    "uptimeMonth": "94.91%",
     "uptimeYear": "96.18%",
     "time": 893,
     "timeDay": 786,
     "timeWeek": 858,
-    "timeMonth": 887,
+    "timeMonth": 890,
     "timeYear": 893,
     "dailyMinutesDown": {
       "2026-10-22": 212,
@@ -97,7 +97,8 @@
       "2026-12-11": 244,
       "2026-12-13": 462,
       "2026-12-16": 24,
-      "2026-12-17": 240
+      "2026-12-17": 240,
+      "2026-12-19": 5
     }
   },
   {
@@ -114,7 +115,7 @@
     "time": 676,
     "timeDay": 766,
     "timeWeek": 664,
-    "timeMonth": 617,
+    "timeMonth": 627,
     "timeYear": 676,
     "dailyMinutesDown": {}
   },
@@ -123,16 +124,16 @@
     "url": "https://bot.comn.click/health",
     "icon": "https://icons.duckduckgo.com/ip3/bot.comn.click.ico",
     "slug": "telegram-bot",
-    "status": "up",
-    "uptime": "94.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.60%",
+    "status": "down",
+    "uptime": "94.39%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "89.92%",
     "uptimeMonth": "94.98%",
-    "uptimeYear": "94.38%",
+    "uptimeYear": "94.39%",
     "time": 687,
     "timeDay": 603,
     "timeWeek": 697,
-    "timeMonth": 690,
+    "timeMonth": 693,
     "timeYear": 687,
     "dailyMinutesDown": {
       "2026-10-23": 1236,
@@ -144,7 +145,8 @@
       "2026-12-11": 239,
       "2026-12-13": 458,
       "2026-12-16": 19,
-      "2026-12-17": 235
+      "2026-12-17": 235,
+      "2026-12-19": 0
     }
   }
 ]
