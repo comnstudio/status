@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1169,
-    "timeDay": 1207,
-    "timeWeek": 1118,
-    "timeMonth": 1133,
-    "timeYear": 1169,
+    "time": 1168,
+    "timeDay": 1111,
+    "timeWeek": 1089,
+    "timeMonth": 1132,
+    "timeYear": 1168,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 872,
-    "timeDay": 300,
-    "timeWeek": 567,
-    "timeMonth": 767,
-    "timeYear": 872,
+    "time": 876,
+    "timeDay": 1123,
+    "timeWeek": 709,
+    "timeMonth": 778,
+    "timeYear": 876,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1197,
-    "timeDay": 644,
-    "timeWeek": 1145,
-    "timeMonth": 1194,
-    "timeYear": 1197,
+    "time": 1192,
+    "timeDay": 863,
+    "timeWeek": 1093,
+    "timeMonth": 1184,
+    "timeYear": 1192,
     "dailyMinutesDown": {}
   },
   {
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 956,
-    "timeDay": 357,
-    "timeWeek": 919,
-    "timeMonth": 888,
-    "timeYear": 956,
+    "time": 951,
+    "timeDay": 595,
+    "timeWeek": 716,
+    "timeMonth": 879,
+    "timeYear": 951,
     "dailyMinutesDown": {}
   },
   {
@@ -76,15 +76,15 @@
     "url": "https://help.comn.click/",
     "icon": "https://icons.duckduckgo.com/ip3/help.comn.click.ico",
     "slug": "help-site",
-    "status": "up",
-    "uptime": "95.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.10%",
-    "uptimeMonth": "93.24%",
-    "uptimeYear": "95.61%",
+    "status": "down",
+    "uptime": "95.67%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "90.31%",
+    "uptimeMonth": "93.23%",
+    "uptimeYear": "95.67%",
     "time": 887,
-    "timeDay": 765,
-    "timeWeek": 843,
+    "timeDay": 0,
+    "timeWeek": 855,
     "timeMonth": 878,
     "timeYear": 887,
     "dailyMinutesDown": {
@@ -100,7 +100,8 @@
       "2026-12-17": 240,
       "2026-12-19": 360,
       "2026-12-21": 72,
-      "2026-12-20": 302
+      "2026-12-20": 302,
+      "2026-12-24": 5
     }
   },
   {
@@ -114,11 +115,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 652,
-    "timeDay": 296,
-    "timeWeek": 419,
-    "timeMonth": 584,
-    "timeYear": 652,
+    "time": 654,
+    "timeDay": 776,
+    "timeWeek": 427,
+    "timeMonth": 590,
+    "timeYear": 654,
     "dailyMinutesDown": {}
   },
   {
@@ -126,15 +127,15 @@
     "url": "https://bot.comn.click/health",
     "icon": "https://icons.duckduckgo.com/ip3/bot.comn.click.ico",
     "slug": "telegram-bot",
-    "status": "up",
-    "uptime": "93.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.29%",
+    "status": "down",
+    "uptime": "94.02%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "90.48%",
     "uptimeMonth": "93.32%",
-    "uptimeYear": "93.93%",
+    "uptimeYear": "94.02%",
     "time": 685,
-    "timeDay": 567,
-    "timeWeek": 674,
+    "timeDay": 0,
+    "timeWeek": 666,
     "timeMonth": 686,
     "timeYear": 685,
     "dailyMinutesDown": {
@@ -150,7 +151,8 @@
       "2026-12-17": 235,
       "2026-12-19": 356,
       "2026-12-21": 72,
-      "2026-12-20": 297
+      "2026-12-20": 297,
+      "2026-12-24": 0
     }
   }
 ]
