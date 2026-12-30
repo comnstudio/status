@@ -13,7 +13,7 @@
     "time": 1161,
     "timeDay": 1103,
     "timeWeek": 1090,
-    "timeMonth": 1122,
+    "timeMonth": 1113,
     "timeYear": 1161,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 868,
     "timeDay": 671,
     "timeWeek": 826,
-    "timeMonth": 796,
+    "timeMonth": 782,
     "timeYear": 868,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 1180,
     "timeDay": 960,
     "timeWeek": 1021,
-    "timeMonth": 1166,
+    "timeMonth": 1154,
     "timeYear": 1180,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 941,
     "timeDay": 704,
     "timeWeek": 797,
-    "timeMonth": 911,
+    "timeMonth": 863,
     "timeYear": 941,
     "dailyMinutesDown": {}
   },
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/help.comn.click.ico",
     "slug": "help-site",
     "status": "up",
-    "uptime": "94.33%",
+    "uptime": "94.34%",
     "uptimeDay": "37.70%",
     "uptimeWeek": "83.07%",
     "uptimeMonth": "90.53%",
-    "uptimeYear": "94.33%",
+    "uptimeYear": "94.34%",
     "time": 886,
     "timeDay": 931,
     "timeWeek": 869,
-    "timeMonth": 877,
+    "timeMonth": 880,
     "timeYear": 886,
     "dailyMinutesDown": {
       "2026-10-22": 212,
@@ -120,7 +120,7 @@
     "time": 659,
     "timeDay": 828,
     "timeWeek": 725,
-    "timeMonth": 640,
+    "timeMonth": 621,
     "timeYear": 659,
     "dailyMinutesDown": {}
   },
@@ -138,7 +138,7 @@
     "time": 683,
     "timeDay": 725,
     "timeWeek": 662,
-    "timeMonth": 679,
+    "timeMonth": 682,
     "timeYear": 683,
     "dailyMinutesDown": {
       "2026-10-23": 1236,
